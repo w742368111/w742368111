@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="224" viewBox="0 0 880 224">
+  <defs>
+    <linearGradient id="background" x2="100%" y2="100%">
+      <stop stop-color="#0b1728"/>
+      <stop offset="1" stop-color="#182e47"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#ff9900"/>
+      <stop offset="1" stop-color="#ffd08a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#83aaca" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="880" height="224" rx="20"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="880" height="224" fill="url(#background)"/>
+    <rect x="592" width="288" height="224" fill="url(#grid)"/>
+    <rect width="880" height="5" fill="url(#accent)"/>
+    <g fill="none" stroke="#789bb8" stroke-width="2">
+      <path d="M630 70h58l39 42h50m-147 42h58l39-42m50 0h46"/>
+      <rect x="612" y="53" width="34" height="34" rx="8" fill="#162b43"/>
+      <rect x="612" y="137" width="34" height="34" rx="8" fill="#162b43"/>
+      <rect x="756" y="91" width="42" height="42" rx="10" fill="#1d3955" stroke="#ffb84d"/>
+      <circle cx="827" cy="112" r="5" fill="#ffb84d" stroke="none"/>
+    </g>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+      <text x="40" y="103" font-size="48" font-weight="700" fill="#f5f8ff">Hi, I'm Vagasa Zhang 👋</text>
+      <text x="42" y="154" font-size="28" font-weight="600" fill="#ffbd66">Independent Cloud-Native Developer</text>
+    </g>
+  </g>
+</svg>
